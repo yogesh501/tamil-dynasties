@@ -1,0 +1,104 @@
+{
+  "dynasties": [
+    {
+      "id": "chola",
+      "name": "Imperial Chola Dynasty",
+      "global_specialty": "Blue-water naval dominance, controlling the Maritime Silk Route across the Bay of Bengal, Sri Lanka, Malacca Strait, and Sumatra. Established democratic village voting structures (Kudavolai).",
+      "kings": [
+        {
+          "name": "Rajaraja Chola I",
+          "period": "985–1014 CE",
+          "specialty": "Consolidated the South Indian empire, conducted massive land surveys, launched early naval raids on northern Sri Lanka and the Maldives.",
+          "built": "Brihadisvara Temple (Thanjavur) - A 216-foot granite structural marvel using mortarless interlocking technology with an 81-ton monolithic capstone."
+        },
+        {
+          "name": "Rajendra Chola I",
+          "period": "1014–1044 CE",
+          "specialty": "Executed a massive northern campaign to the Ganges River and deployed India's largest medieval naval expedition to conquer the Srivijaya Empire (Indonesia/Malaysia).",
+          "built": "Gangaikonda Cholapuram Temple and the Cholagangam Lake (a massive 16-mile artificial reservoir with advanced irrigation floodgates)."
+        }
+      ],
+      "strategic_failures": "Over-extended foreign naval lines, crippling succession disputes among princes post-Kulothunga III, and exhausting treasuries on monumental religious temple builds."
+    },
+    {
+      "id": "pandya",
+      "name": "Pandyan Dynasty",
+      "global_specialty": "Absolute monopoly of the global deep-sea pearl trade across the Gulf of Mannar, reaching markets in Rome, Greece, Ptolemaic Egypt, and Imperial China. Supreme patrons of the Tamil Sangam Literary Assemblies.",
+      "kings": [
+        {
+          "name": "Jatavarman Sundara Pandyan I",
+          "period": "1251–1268 CE",
+          "specialty": "Known as the 'Eminent Conqueror of the South,' he crushed the Hoysalas, Kakatiyas, and Ceylon, bringing the entire Tamil country to the absolute peak of imperial wealth.",
+          "built": "Massive gold plating of the inner roofs of the Chidambaram Natarajar Temple and Srirangam Ranganathaswamy Temple using conquered spoils."
+        },
+        {
+          "name": "Maravarman Kulasekhara Pandyan I",
+          "period": "1268–1308 CE",
+          "specialty": "Maintained prosperous maritime trade relations with Kublai Khan of China and the Mamluk Sultanate of Cairo. Invaded Ceylon to seize the sacred Tooth Relic.",
+          "built": "The monumental expansion corridors, massive multi-layered outer fortress walls, and base foundations of the Meenakshi Temple complex in Madurai."
+        }
+      ],
+      "strategic_failures": "The catastrophic civil war for the crown between the rival half-brothers Sundara Pandya and Vira Pandya (1310 CE), which totally shattered the defense lines and allowed the Khilji commander Malik Kafur to loot Madurai."
+    },
+    {
+      "id": "chera",
+      "name": "Chera Dynasty",
+      "global_specialty": "Monopoly over the international black pepper and spice trade. Governed Muziris (Pattanam), the most lucrative trans-oceanic port on the Arabian Sea, extensively documented in the Greco-Roman 'Muziris Papyrus'.",
+      "kings": [
+        {
+          "name": "Cheran Senguttuvan",
+          "period": "2nd Century CE (Sangam Era)",
+          "specialty": "Famous military expedition to Northern India to secure holy Himalayan stone. Established the historic Pattini (Kannagi) worship tradition across South India and Sri Lanka.",
+          "built": "The original consecrated stone Shrine of Kannagi (Pattini Temple) and fortified ancient naval outposts along the Malabar Coast to intercept pirates."
+        },
+        {
+          "name": "Rama Varma Kulashekhara",
+          "period": "1090–1102 CE",
+          "specialty": "Transformed the kingdom into a resilient defensive machine to survive the brutal 100-year total warfare launched by the invading Imperial Cholas.",
+          "built": "The monsoon-resistant, heavy timber-framed, interlocking granite foundations of the Thiruvanchikulam Mahadeva Temple."
+        }
+      ],
+      "strategic_failures": "Severe administrative fragmentation of central power into decentralized independent local chiefdoms (Nadus), creating an irreversible lack of unified military command."
+    },
+    {
+      "id": "pallava",
+      "name": "Pallava Dynasty",
+      "global_specialty": "Inventors of free-standing Dravidian stone architecture. Originators of the Pallava Grantha Script, which became the direct mother-ancestor alphabet for Southeast Asian scripts including Khmer (Cambodia), Thai, Lao, and Javanese.",
+      "kings": [
+        {
+          "name": "Mahendravarman I",
+          "period": "600–630 CE",
+          "specialty": "A genius polymath scholar, dramatist, and engineer who pioneered cutting-edge monolithic rock carving techniques directly out of raw mountain faces.",
+          "built": "The Mandagapattu Rock-cut Cave Temple (the first brickless, timberless, mortarless monolithic cave sanctuary in Tamil Nadu)."
+        },
+        {
+          "name": "Narasimhavarman I (Mamalla)",
+          "period": "630–668 CE",
+          "specialty": "Nicknamed 'The Great Wrestler.' Sacked the Western Chalukyan capital of Badami. Transformed Mamallapuram into a key strategic port connecting India to China.",
+          "built": "The legendary Pancha Rathas (Five Monolithic Stone Chariots) and the spectacular Shore Temple directly facing the Bay of Bengal at Mahabalipuram."
+        }
+      ],
+      "strategic_failures": "Ensnared the kingdom in an exhausting, multigenerational war of attrition with the Chalukyas of Badami, bleeding the state treasury completely dry and making them helpless against the Chola resurgence."
+    },
+    {
+      "id": "nayak",
+      "name": "Nayak Kingdoms",
+      "global_specialty": "Re-engineered Tamil architectural spaces into mega-scale monuments. Maintained high-value commercial trade networks involving pearls, textiles, and saltpetre with the Dutch East India Company (VOC) and Portuguese.",
+      "kings": [
+        {
+          "name": "Visvanatha Nayak",
+          "period": "1529–1564 CE",
+          "specialty": "The brilliant founder of the independent Madurai Nayak line. Created the revolutionary 'Palayakarar' (Poligar) decentralized military-administrative defense system.",
+          "built": "Reconstructed the core urban layout of Madurai into a cosmic lotus shape and constructed the massive defensive stone fortresses surrounding Trichy."
+        },
+        {
+          "name": "Tirumalai Nayak",
+          "period": "1623–1659 CE",
+          "specialty": "The most powerful Nayak ruler. Shifted the sovereign capital back to Madurai, fiercely defended the kingdom against Mysore raids, and globalized local weaving industries.",
+          "built": "The breathtaking Thousand Pillared Hall, the towering 160-foot outer Gopurams of the Madurai Meenakshi Temple, and the Tirumalai Nayak Palace (blending Dravidian, Italian, and Islamic design elements)."
+        }
+      ],
+      "strategic_failures": "Fatal internal fragmentation. The Madurai, Thanjavur, and Gingee Nayak branches engaged in relentless civil wars against each other, even inviting predatory foreign forces like the Bijapur Sultanate to attack rival Tamil kingdoms, destroying any unified defense."
+    }
+  ]
+}
